@@ -62,3 +62,4 @@ Set the virtual disk to a fixed maximum size and store VMs on a separate drive f
 VMware Workstation Player is a trademark of Broadcom and its subsidiaries. Windows is a trademark of Microsoft Corporation. Always check the current license terms and EULA for the exact version before commercial use.
 
 <!-- m:843622cead -->
+
